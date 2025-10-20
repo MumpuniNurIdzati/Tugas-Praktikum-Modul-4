@@ -1,0 +1,4 @@
+// 
+Saat Universitas dihapus, objek Mahasiswa masih ada karena hubungan agregasi bersifat lemah (tidak saling bergantung).
+Saat Mobil dihapus, Mesin ikut hilang karena hubungan komposisi bersifat kuat (objek bagian bergantung pada induknya).
+//

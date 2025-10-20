@@ -1,0 +1,2 @@
+Agregasi: hubungan lemah, objek anak tetap ada jika induk dihapus.
+Komposisi: hubungan kuat, objek anak hilang jika induk dihapus.
